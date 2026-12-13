@@ -2,7 +2,7 @@
 // AUTO-GENERATED — do not edit by hand.
 // Run: npm run enrich
 // Sources: Wikipedia REST API + Wikimedia Commons (CC BY-SA) + OpenAI evaluation
-// Last updated: 2026-12-06T11:02:46.580Z
+// Last updated: 2026-12-13T16:46:12.963Z
 // Topics enriched: 284 / 304
 
 (function () {
